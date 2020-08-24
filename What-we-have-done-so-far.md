@@ -14,5 +14,5 @@
 - [ ] Implement learning rules
 
 ### Resources
-*Theoretical Neuroscience*, Peter Dayan and L. F. Abbot
+*Theoretical Neuroscience*, Peter Dayan and L. F. Abbot  
 *Critical Limits in a Bump Attractor Network of Spiking Neurons*, Alberto Arturo Vergani and Christian Robert Huyck
