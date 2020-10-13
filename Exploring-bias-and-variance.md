@@ -66,7 +66,14 @@ The most stable weights that still let the bump move with high levels of noise a
 - The simulation time was 10 seconds
 - The repetitions with different random seeds for every couple of parameters was at least 30
 
-![Also, the first results showed a bias caused by moving the starting point, so we fixed that moving the fixed points between conditions instead.](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)
+Also, the first results showed a bias caused by moving the starting point, so we fixed that moving the fixed points between conditions instead.
+
+X axis: Fixed points number  
+Y axis: Amount of error
+The noise rises going right and down  
+![X axis: Fixed points number  
+Y axis: Amount of error
+The noise rises going right and down](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)
 
 ## Setting up large-scale simulations
 
