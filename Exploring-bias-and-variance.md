@@ -28,10 +28,10 @@ These experiments are intended to discover how many fixed points are optimal for
 
 ## Selecting a sensible metric
 
-- ~Absolute difference of the starting point and the mean spike position at the last interval of time~ Doesn't consider circularity
-- ~Same thing but using circular mean~ Too much dependent on distribution of last values
-- ~Coefficient of linear regression fitted one spike distribution with fixed intercept~ Doesn't consider variance nor circularity
-- Fitting the first and last segment to a Von Mises distribution and taking the Kullback–Leibler divergence between the two
+- Absolute difference of the starting point and the mean spike position at the last interval of time *Doesn't consider circularity*
+- Same thing but using circular mean *Too much dependent on distribution of last values*
+- Coefficient of linear regression fitted one spike distribution with fixed intercept *Doesn't consider variance nor circularity*
+- **Fitting the first and last segment to a Von Mises distribution and taking the Kullback–Leibler divergence between the two**
 
 This were tested with different starting points for the fitting process, trying to fit the mean index of spikes for each time point, and trying to take the relative entropy of the bare data, but the best performing solution was to fit the data to a Von Mises fixing the location of the distribution on the standard deviation of the data.
 
@@ -66,6 +66,8 @@ The most stable weights that still let the bump move with high levels of noise a
 - The simulation time was 10 seconds
 - The repetitions with different random seeds for every couple of parameters was at least 30
 
+![Also, the first results showed a bias caused by moving the starting point, so we fixed that moving the fixed points between conditions instead.](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)
+
 ## Setting up large-scale simulations
 
 This was done thanks to a computer in Manchester, that can be used to connect on the Spinnaker. It has 32 cores and the tasks where parallelized, still for some simulations the time required surpassed the 200 hours.
@@ -76,6 +78,6 @@ The data for every simulation is stored in a csv with the random seed and parame
 
 ## Analyzing data to find optimal trade-off
 
-This will be hopefully achieved in the next days, maybe with conditional empty for different levels of noise given the number of fixed points.
 
-With the next results we expect to observe that with every fixed point number condition has a level of noise after of which shows stability
+With the next results we expect to observe that with every fixed point number condition has a level of noise after of which shows stability.
+Maybe with conditional empty for different levels of noise given the number of fixed points we can show the optimal number of fixed point for level of noise in terms of information content.
