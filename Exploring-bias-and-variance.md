@@ -72,8 +72,7 @@ Y axis: Amount of error
 The noise rises going right and down  
 ![X axis: Fixed points number  
 Y axis: Amount of error
-The noise rises going right and down](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)  
-As you can see in the image after 8e-4 the error remains pretty much fixed
+The noise rises going right and down](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)
 
 ## Setting up large-scale simulations
 
