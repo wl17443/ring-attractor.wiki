@@ -55,7 +55,7 @@ And has the best ability to discern if the sections considered are
 The most stable weights that still let the bump move with high levels of noise are:
 
 - Excitatory synapses: .05 
-- Inhibitory synapses: .100
+- Inhibitory synapses: .10
 - Excitatory synapses in fixed points: .05
 - Inhibitory synapses in fixed points: .25
 - The number of neurons was set to 256
