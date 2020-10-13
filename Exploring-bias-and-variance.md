@@ -58,7 +58,6 @@ The most stable weights that still let the bump move with high levels of noise a
 - Inhibitory synapses: .100
 - Excitatory synapses in fixed points: .05
 - Inhibitory synapses in fixed points: .25
-
 - The number of neurons was set to 256
 - The fixed point comprised 3 neurons, with 5 excitatory and 7 inhibitory synapses for each side
 - The fixed points ranged from 0 to 32, where to bump was dragged into the bump even at low levels of noise
