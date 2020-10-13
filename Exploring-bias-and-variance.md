@@ -69,11 +69,12 @@ The most stable weights that still let the bump move with high levels of noise a
 Also, the first results showed a bias caused by moving the starting point, so we fixed that moving the fixed points between conditions instead.
 
 X axis: Fixed points number  
-Y axis: Amount of error
+Y axis: Amount of error  
 The noise rises going right and down  
 ![X axis: Fixed points number  
 Y axis: Amount of error
-The noise rises going right and down](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)
+The noise rises going right and down](https://github.com/wl17443/ring-attractor/blob/master/analyses/pic1.png)  
+As you can see in the image after 8e-4 the error remains pretty much fixed
 
 ## Setting up large-scale simulations
 
@@ -85,6 +86,7 @@ The data for every simulation is stored in a csv with the random seed and parame
 
 ## Analyzing data to find optimal trade-off
 
-
-With the next results we expect to observe that with every fixed point number condition has a level of noise after of which shows stability.
+With the next results we expect to observe that with every fixed point number condition has a level of noise after of which shows stability.  
 Maybe with conditional empty for different levels of noise given the number of fixed points we can show the optimal number of fixed point for level of noise in terms of information content.
+
+This paragraph will be completed after that
