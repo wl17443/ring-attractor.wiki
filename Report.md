@@ -36,5 +36,5 @@ In the low surface the bumps dies immediately, in the high one the bump is stabl
 
 
 ## Single simulation from weights in the flat area
-The low excitatory weights in this area make the fixed point repulsive, since bumps are more stable outside of it
+The low inhibitory weights in this area make the fixed point repulsive, since bumps are more stable outside of it.
 ![heatmap_flat_surface](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/fp_crit1.png)
