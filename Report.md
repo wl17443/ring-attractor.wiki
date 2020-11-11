@@ -1,22 +1,34 @@
-### Bump with noise and fixed point
-![text](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/fixed_point.png)
+## Bump with noise and fixed point
+White noise is added as voltage at every update, independently for every neuron. 
+![text](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/fixed_point.png)
 
-### Relation between noise and fixed points
-The network is able to resist to higher levels of noise as we add more fixed points
-![scatter](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatter3d.png)
-![line](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/error_by_noise.png)
+## Relation between noise and fixed points
+The network is able to resist to higher levels of noise as we add more fixed points.
+![scatter](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/scatter3d.png)
 
-### Relation between weights and stability
-![explosion](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/explosion.png)
+![line](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/lines/error_by_noise.png)
 
-### Dependence of network stability on weights without noise
-![scatter weight stability of whole network](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/spike_number_by_weight_zoomed.png)
 
-### Single simulation from weights in the critical area
-![example of critical zone](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmap_critical_2.png)
+## Relation between weights and stability
+In general, if excitatory weights are too strong, the bump explodes.
+![explosion](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/explosion.png)
 
-### Dependence of network stability on weights with noise
-![scatter weight stability of whole network with noise](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/spike_number_by_weight_with_noise_zoomed.png)
+## Dependence of network stability on weights without noise
+Low is stable, high is exploding. In the middle there are intermediate explosions.
+![scatter weight stability of whole network](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/spike_number_by_weight_zoomed.png)
 
-### Dependence of single fixed point on its weights with noise
-![scatter weight stability of network with noise with fp](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/spike_number_by_weight_with_noise_and_fp.png)
+
+## Dependence of network stability on weights with noise
+Same as before, you can notice that there are less stable cases, and that the intermediate surface is smoother, as expected.
+![scatter weight stability of whole network with noise](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/spike_number_by_weight_seed%3D2020.png)
+
+
+## Single simulation from weights in the critical area
+This is one of the intermediate cases.
+![example of critical zone](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/crit2.png)
+
+
+## Dependence of single fixed point on its weights with noise
+Now the network's weights are not being varied, we only change the weights of a fixed point situated where the bump starts.  
+In the low surface the bumps dies immediately, in the high one the bump is stable. There is no explosion
+![scatter weight stability of network with noise with fp](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/spike_number_by_weight_fp_seed%3D2020.png)
