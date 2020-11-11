@@ -31,7 +31,7 @@ This is one of the intermediate cases.
 
 ## Dependence of single fixed point on its weights with noise
 Now the network's weights are not being varied, we only change the weights of a fixed point situated where the bump starts.  
-In the low surface the bumps dies immediately, in the high one the bump is stable. There is no explosion
+In the low surface the bumps dies immediately, in the high one the bump is stable. There is no explosion in any case.
 ![scatter weight stability of network with noise with fp](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/spike_number_by_weight_fp_seed%3D2020.png)
 
 
