@@ -15,7 +15,7 @@ In general, if excitatory weights are too strong, the bump explodes.
 ![explosion](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/explosion.png)
 
 ## Dependence of network stability on weights without noise
-Low is stable, high is exploding. In the middle there are intermediate explosions.
+Low is stable, high is exploding. In the middle there are intermediate states.
 ![scatter weight stability of whole network](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/spike_number_by_weight_zoomed.png)
 
 
