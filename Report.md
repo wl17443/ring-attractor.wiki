@@ -32,3 +32,8 @@ This is one of the intermediate cases.
 Now the network's weights are not being varied, we only change the weights of a fixed point situated where the bump starts.  
 In the low surface the bumps dies immediately, in the high one the bump is stable. There is no explosion
 ![scatter weight stability of network with noise with fp](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/spike_number_by_weight_fp_seed%3D2020.png)
+
+
+## Single simulation from weights in the flat area
+The bump shows a wave-like behavior that could explain the reduced number of spikes
+https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/fp_crit1.png
