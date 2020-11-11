@@ -15,7 +15,7 @@ These experiments are intended to discover how many fixed points are optimal for
 - [x] Selecting a sensible metric
 - [x] Finding the right parameters
 - [x] Setting up large-scale simulations
-- [ ] Analyzing data to find optimal trade-off
+- [x] Analyzing data to find optimal trade-off
 
 ## Establishing a workflow
 
