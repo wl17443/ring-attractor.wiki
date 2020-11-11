@@ -3,7 +3,8 @@ White noise is added as voltage at every update, independently for every neuron.
 ![text](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/heatmaps/fixed_point.png)
 
 ## Relation between noise and fixed points
-The network is able to resist to higher levels of noise as we add more fixed points.
+The network is able to resist to higher levels of noise as we add more fixed points.  
+The bump always is ignited in the middle of two fixed points.  
 ![scatter](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/scatterplots/scatter3d.png)
 
 ![line](https://github.com/wl17443/ring-attractor/blob/julia/plots/julia/lines/error_by_noise.png)
