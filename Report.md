@@ -5,6 +5,8 @@ I then connected the neurons with a 2-4 connectivity rule (2 excitatory synapses
 
 ![connectivity](https://github.com/wl17443/ring-attractor/blob/master/plots/github/connectivity.png)  
 *I'm still working on a decent representation, this is what I have so far*
+
+
 After that, I injected noise into the network, trying with different sources (correlated noise, Ornstein-Uhlenbeck process, white noise) and I concluded that white noise was the most relevant for our study. The noise has mean 0 and standard deviation between 0 and 3e-3, and is computed independently for every neuron at every time step. I manually explored the behaviour of the network under different amounts of noise, to find stable weight strengths. To address self-ignition of bumps due to noise, I increased the membrane time constant by 1ms, without compromising the plausibility of the model. I also changed to connectivity from 2-4 to 5-7, to increase stability.
 
 
